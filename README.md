@@ -1,4 +1,3 @@
-````markdown
 # Home Credit Default Risk — Credit Default Prediction
 
 > This work was completed to satisfy the requirements of the **GCI World 2026 (Global Consumer Intelligence)** competition.
@@ -30,11 +29,10 @@ The competition uses a subset of the original Home Credit Default Risk tables st
 
 ## Repository Structure
 
-```text
-.
-├── README.md
-├── MODEL_FILE.ipynb                      # End-to-end EDA, preprocessing, feature engineering, tuning, and inference
-├── HomeCredit_columns_description.xlsx   # Feature descriptions
-├── input/                                # Dataset for Training and Testing
-└── output/
-    └── submission.csv                    # Generated test Default Probabilities 
+| Path | Description |
+| --- | --- |
+| `README.md` | Project overview and documentation |
+| `MODEL_FILE.ipynb` | End-to-end EDA, preprocessing, feature engineering, tuning, and inference |
+| `HomeCredit_columns_description.xlsx` | Feature descriptions |
+| `input/` | Dataset for training and testing |
+| `output/submission.csv` | Generated test default probabilities |
